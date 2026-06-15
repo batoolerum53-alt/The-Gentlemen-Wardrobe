@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">The Gentlman Wardrobe</div>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Back Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="costumize.html">Customize</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="cart.html">Cart 🛒 <span id="cartCount">0</span>/
+    </ul>
+  </nav>
+</header>
+
+<section class="cart-page">
+  <h2>Your Cart</h2>
+  <div id="cartItems"></div>
+  <h3>Total: Rs <span id="total">0</span></h3>
+  <button onclick="checkout()" class="checkout-btn">Checkout</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

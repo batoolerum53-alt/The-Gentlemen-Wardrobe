@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Customize</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<div class="logo">Royal Threads</div>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="costumize.html">Customize</a></li>
+      <li><a href="contact.html">Contact</a></li>
+
+</ul>
+</nav>
+</header>
+
+<section class="custom-section">
+   <br>
+   <br>
+
+<h1>Customize Outfit</h1>
+<br>
+<br>
+
+
+<form onsubmit="submitForm(event)">
+<input type="text" placeholder="Full Name" required>
+<input type="email" placeholder="Email Address" required>
+<input type="number" placeholder="Phone Number" required>
+<select id="cat" name="category">
+   <option value="Shalwar Kameez">Shalwar Kameez</option>
+   <option value="Coat">Coat</option>
+   <option value="Waistcoat">Waistcoat</option>
+   <option value="Accessories">Accessories</option>
+</select>
+<textarea rows="5" placeholder="Measurements, fabric choice and design details"></textarea>
+
+<button type="btn">Submit Custom Request</button>
+</form>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
